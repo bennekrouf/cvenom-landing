@@ -209,7 +209,7 @@
       },
       "dataSharing": {
         "title": "Data Sharing and Disclosure",
-        "content": "We do not sell your personal data, and we do not share your CV data with third parties. Your CV is never used for AI training or for any purpose beyond providing our core services. The one exception to third-party sharing is the advertising pixel described below: it runs on this website only, never inside the product, and only if you have agreed to it."
+        "content": "We do not sell your personal data, and we do not share your CV data with third parties. Your CV is never used for AI training or for any purpose beyond providing our core services. The one exception to third-party sharing is the advertising pixel described below: it never receives your CV, and it runs only if you have agreed to it, on each site separately."
       },
       "userRights": {
         "title": "Your Rights",
@@ -224,7 +224,7 @@
       },
       "advertising": {
         "title": "Advertising",
-        "content": "If you agree to it, we load the Meta (Facebook) advertising pixel on cvenom.com. It tells us which of our ads brought people here and whether they went on to open the Studio or get in touch. It is never loaded before you have agreed; it does not run on studio.cvenom.com; and it is never sent your CV, your name or your email address — only that an anonymous visit, click or contact happened and which button it came from. Meta is based in the United States and its own privacy policy governs what it does with that data. If you refuse, nothing is loaded, and your refusal is remembered.",
+        "content": "If you agree to it, we load the Meta (Facebook) advertising pixel. It tells us which of our ads brought people here and whether they went on to open the Studio, sign up, buy credits or get in touch. It is never loaded before you have agreed, and it is never sent your CV, your name or your email address — only that an anonymous visit, click, signup, purchase or contact happened. A purchase reports the amount and currency and nothing else. The pixel runs on cvenom.com and on studio.cvenom.com; because these are separate sites, you are asked on each one, and refusing on one does not load it on the other. Inside the Studio it is held back entirely on any page whose address carries something of yours, such as the editor with a profile selected. Meta is based in the United States and its own privacy policy governs what it does with that data. If you refuse, nothing is loaded, and your refusal is remembered.",
         "manageLabel": "Change or withdraw your advertising consent"
       },
       "contact": {

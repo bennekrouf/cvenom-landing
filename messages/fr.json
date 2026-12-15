@@ -209,7 +209,7 @@
       },
       "dataSharing": {
         "title": "Partage et Divulgation des Données",
-        "content": "Nous ne vendons pas vos données personnelles et nous ne partageons pas les données de votre CV avec des tiers. Votre CV n'est jamais utilisé pour l'entraînement de modèles d'IA, ni pour aucune autre finalité que la fourniture de nos services principaux. La seule exception au partage avec un tiers est le pixel publicitaire décrit ci-dessous : il ne s'exécute que sur ce site web, jamais dans le produit, et uniquement si vous l'avez accepté."
+        "content": "Nous ne vendons pas vos données personnelles et nous ne partageons pas les données de votre CV avec des tiers. Votre CV n'est jamais utilisé pour l'entraînement de modèles d'IA, ni pour aucune autre finalité que la fourniture de nos services principaux. La seule exception au partage avec un tiers est le pixel publicitaire décrit ci-dessous : votre CV ne lui est jamais transmis, et il ne s'exécute que si vous l'avez accepté, sur chaque site séparément."
       },
       "userRights": {
         "title": "Vos Droits",
@@ -224,7 +224,7 @@
       },
       "advertising": {
         "title": "Publicité",
-        "content": "Si vous l'acceptez, nous chargeons le pixel publicitaire de Meta (Facebook) sur cvenom.com. Il nous indique quelles de nos publicités ont amené des visiteurs ici, et si ceux-ci ont ensuite ouvert le Studio ou pris contact. Il n'est jamais chargé avant votre accord ; il ne s'exécute pas sur studio.cvenom.com ; et ni votre CV, ni votre nom, ni votre adresse e-mail ne lui sont transmis — seulement qu'une visite, un clic ou une prise de contact anonyme a eu lieu, et depuis quel bouton. Meta est établie aux États-Unis et sa propre politique de confidentialité régit ce qu'elle fait de ces données. Si vous refusez, rien n'est chargé, et votre refus est conservé.",
+        "content": "Si vous l'acceptez, nous chargeons le pixel publicitaire de Meta (Facebook). Il nous indique quelles de nos publicités ont amené des visiteurs ici, et si ceux-ci ont ensuite ouvert le Studio, créé un compte, acheté des crédits ou pris contact. Il n'est jamais chargé avant votre accord, et ni votre CV, ni votre nom, ni votre adresse e-mail ne lui sont transmis — seulement qu'une visite, un clic, une inscription, un achat ou une prise de contact anonyme a eu lieu. Un achat transmet le montant et la devise, rien d'autre. Le pixel s'exécute sur cvenom.com et sur studio.cvenom.com ; ces deux sites étant distincts, la question vous est posée sur chacun, et un refus sur l'un n'autorise rien sur l'autre. Dans le Studio, il est entièrement bloqué sur toute page dont l'adresse contient une de vos données, par exemple l'éditeur avec un profil sélectionné. Meta est établie aux États-Unis et sa propre politique de confidentialité régit ce qu'elle fait de ces données. Si vous refusez, rien n'est chargé, et votre refus est conservé.",
         "manageLabel": "Modifier ou retirer votre consentement publicitaire"
       },
       "contact": {
