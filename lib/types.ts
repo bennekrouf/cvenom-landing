@@ -130,11 +130,23 @@ export interface Translations {
         intro: string;
         items: string[];
       };
+      advertising: {
+        title: string;
+        content: string;
+        manageLabel: string;
+      };
       contact: {
         title: string;
         content: string;
       };
     };
+  };
+  consent: {
+    title: string;
+    body: string;
+    privacyLink: string;
+    accept: string;
+    refuse: string;
   };
   terms: {
     title: string;

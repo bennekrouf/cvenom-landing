@@ -3,8 +3,20 @@
 import { use } from 'react';
 import { useTranslation } from '../../../../lib/i18n';
 import { useAppState } from '@/lib/useAppState';
+import { adsPixelId, clearConsent } from '@/lib/consent';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+
+/**
+ * Forget the stored answer and reload, so the banner asks again. A reload is
+ * what actually stops a pixel that is already running in this page — clearing
+ * the answer on its own only decides what happens next time.
+ */
+function resetConsent(e: React.MouseEvent) {
+  e.preventDefault();
+  clearConsent();
+  window.location.reload();
+}
 
 export default function Privacy({ params }: { params: Promise<{ lang: 'en' | 'fr' }> }) {
   const { lang } = use(params);
@@ -71,6 +83,31 @@ export default function Privacy({ params }: { params: Promise<{ lang: 'en' | 'fr
               ))}
             </ul>
           </section>
+
+          {/* Only shown when there is actually a pixel to consent to. A
+              privacy policy describing a tracker the site does not load
+              would be worse than saying nothing. */}
+          {adsPixelId() && (
+            <section className="mb-8">
+              <h2 className="text-2xl font-semibold mb-4">{t.privacy.sections.advertising.title}</h2>
+              <p className="mb-4">{t.privacy.sections.advertising.content}</p>
+              <p className="mb-4">
+                <a
+                  href="https://www.facebook.com/privacy/policy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#FF6B00] hover:underline"
+                >
+                  Meta Privacy Policy
+                </a>
+              </p>
+              <p>
+                <a href="#" onClick={resetConsent} className="text-[#FF6B00] hover:underline">
+                  {t.privacy.sections.advertising.manageLabel}
+                </a>
+              </p>
+            </section>
+          )}
 
           <section className="mb-8">
             <h2 className="text-2xl font-semibold mb-4">{t.privacy.sections.contact.title}</h2>

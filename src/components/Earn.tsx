@@ -1,5 +1,6 @@
 import { useLang } from '@/lib/useLang';
 import { useTranslation } from '../../lib/i18n';
+import { trackStudioClick } from '@/lib/meta-pixel';
 
 export default function Earn() {
   const lang = useLang();
@@ -28,6 +29,7 @@ export default function Earn() {
             </ul>
             <a
               href="https://studio.cvenom.com/en/bd"
+              onClick={() => trackStudioClick('earn')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary w-fit mt-2"

@@ -175,7 +175,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: November 6, 2025",
+    "lastUpdated": "Last updated: December 15, 2026",
     "sections": {
       "introduction": {
         "title": "Introduction",
@@ -209,7 +209,7 @@
       },
       "dataSharing": {
         "title": "Data Sharing and Disclosure",
-        "content": "We do not share, sell, or exploit your personal data with third parties. We do not use your CV data for AI training or any other purpose beyond providing our core services. Your data remains confidential and is used solely to optimize your CV and improve your job search experience."
+        "content": "We do not sell your personal data, and we do not share your CV data with third parties. Your CV is never used for AI training or for any purpose beyond providing our core services. The one exception to third-party sharing is the advertising pixel described below: it runs on this website only, never inside the product, and only if you have agreed to it."
       },
       "userRights": {
         "title": "Your Rights",
@@ -222,11 +222,23 @@
           "Right to withdraw consent at any time for data processing activities"
         ]
       },
+      "advertising": {
+        "title": "Advertising",
+        "content": "If you agree to it, we load the Meta (Facebook) advertising pixel on cvenom.com. It tells us which of our ads brought people here and whether they went on to open the Studio or get in touch. It is never loaded before you have agreed; it does not run on studio.cvenom.com; and it is never sent your CV, your name or your email address — only that an anonymous visit, click or contact happened and which button it came from. Meta is based in the United States and its own privacy policy governs what it does with that data. If you refuse, nothing is loaded, and your refusal is remembered.",
+        "manageLabel": "Change or withdraw your advertising consent"
+      },
       "contact": {
         "title": "Contact Us",
         "content": "If you have any questions about this Privacy Policy or wish to exercise your data rights, please contact us at privacy@cvenom.com. As a Swiss company, we comply with Swiss data protection regulations and are committed to addressing any privacy concerns promptly."
       }
     }
+  },
+  "consent": {
+    "title": "Cookies and advertising",
+    "body": "We would like to load the Meta advertising pixel, so we can tell which of our ads actually work. Nothing is loaded unless you agree, and it is never sent your CV or your email address.",
+    "privacyLink": "Read our privacy policy",
+    "accept": "Accept",
+    "refuse": "Refuse"
   },
   "terms": {
     "title": "Terms of Service",

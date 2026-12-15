@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { FiMail } from 'react-icons/fi';
+import { trackContact } from '@/lib/meta-pixel';
 
 interface FormData {
   name: string;
@@ -28,6 +29,10 @@ export default function ContactForm() {
           }
         });
       }
+
+      // The form's own fields are deliberately not passed on — only that a
+      // contact happened. A no-op until the visitor has agreed to the pixel.
+      trackContact('contact_form', 'contact_page');
 
       const apiUrl = process.env.NODE_ENV === 'production'
         ? 'https://gateway.api0.ai/api/contact'
