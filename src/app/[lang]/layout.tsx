@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation';
 import { Metadata } from 'next';
 import SetHtmlLang from '@/components/SetHtmlLang';
 import RefCapture from '@/components/RefCapture';
+import ConsentBanner from '@/components/ConsentBanner';
 
 const supportedLangs = ['en', 'fr'] as const;
 type Lang = typeof supportedLangs[number];
@@ -52,6 +53,9 @@ export default async function LangLayout({ children, params }: Props) {
         <RefCapture />
       </Suspense>
       {children}
+      {/* Renders nothing unless an advertising pixel is configured
+          (NEXT_PUBLIC_META_PIXEL_ID) and the visitor has not yet answered. */}
+      <ConsentBanner />
     </>
   );
 }

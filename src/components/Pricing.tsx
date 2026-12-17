@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { Check, Gift, Sparkles, Zap } from 'lucide-react';
 import { useLang } from '@/lib/useLang';
 import { useTranslation } from '../../lib/i18n';
+import { trackStudioClick } from '@/lib/meta-pixel';
 
 // The three ways to have credits: the free start, one-off top-ups, and the
 // mayorana plans. The plans' prices are mayorana's (api0 gateway, via the
@@ -76,7 +77,13 @@ export default function Pricing() {
                 </li>
               ))}
             </ul>
-            <a href={STUDIO_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary mt-6 text-center">
+            <a
+              href={STUDIO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary mt-6 text-center"
+              onClick={() => trackStudioClick('pricing')}
+            >
               {p.free.cta}
             </a>
           </div>
@@ -138,7 +145,13 @@ export default function Pricing() {
                 </li>
               ))}
             </ul>
-            <a href={`${STUDIO_URL}/credits`} target="_blank" rel="noopener noreferrer" className="btn-secondary mt-6 text-center">
+            <a
+              href={`${STUDIO_URL}/credits`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary mt-6 text-center"
+              onClick={() => trackStudioClick('pricing')}
+            >
               {p.topUp.cta}
             </a>
           </div>

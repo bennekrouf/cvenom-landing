@@ -1,6 +1,7 @@
 'use client';
 
 import { FaWhatsapp } from 'react-icons/fa';
+import { trackContact } from '@/lib/meta-pixel';
 
 interface WhatsAppButtonProps {
   number?: string;
@@ -28,6 +29,7 @@ export const WhatsAppButton = ({
         }
       });
     }
+    trackContact('whatsapp', source);
   };
 
   return (
@@ -58,6 +60,7 @@ export const FloatingWhatsApp = () => {
         }
       });
     }
+    trackContact('whatsapp', 'floating_button');
   };
 
   return (
